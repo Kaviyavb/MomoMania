@@ -99,7 +99,7 @@ import Masalatea from "../assets/Masalatea.jpg"; // Importing an image for the m
 import Lemonice from "../assets/Lemonice.jpg"; // Importing an image for the menu
 import Periperi from "../assets/Periperi.jpg"; // Importing an image for the menu
 import Crispycheesemomo from "../assets/Crispycheesemomo.jpg"; // Importing an image for the menu
-import Goldencrunchvegmomo from "../assets/GoldenCrunchVegMomo.jpg"; // Importing an image for the menu
+import Goldencrunchvegmomo from "../assets/Goldencrunchvegmomo.jpg"; // Importing an image for the menu
 import PaneerCornDelightMomo from "../assets/PaneerCornDelightMomo.jpg"; // Importing an image for the menu
 import SpicyChickenMomo from "../assets/SpicyChickenMomo.jpg"; // Importing an image for the menu
 import Himalayanvegmomo from "../assets/Himalayanvegmomo.jpg"; // Importing an image for the menu
