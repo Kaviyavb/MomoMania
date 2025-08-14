@@ -1,0 +1,122 @@
+.menu-page {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8f0;
+}
+
+.menu-page h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ae4604;
+}
+
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.category-buttons button {
+  padding: 10px 20px;
+  border: none;
+  background: #ec473b; 
+  /* background: linear-gradient(to right, #f42f0c,#767de8,#ff6b35); */
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.category-buttons button.active,
+.category-buttons button:hover {
+  /* background: #e67e22; */
+  background: #ec473b; 
+  transform: scale(1.05);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.menu-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  margin: 10px 0 5px;
+  color: #d35400;
+}
+
+.menu-card p {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #555;
+}
+
+.menu-card button {
+  margin-bottom: 15px;
+  padding: 8px 16px;
+  /* background: linear-gradient(45deg, #e67e22, #f39c12); */
+  background: #ec473b; 
+  border: none;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-card button:hover {
+  /* background: linear-gradient(45deg, #f39c12, #e67e22);*/
+  
+  background: #e87630; 
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+}
+.category-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  /* background: #e67e22; */
+  background: #ec473b; 
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+.menu-card {
+  position: relative; /* Needed for badge positioning */
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}

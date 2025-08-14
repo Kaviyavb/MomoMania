@@ -1,0 +1,25 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fffaf5;
+  color: #333;
+}
+
+/* Layout container so footer sticks at bottom */
+main {
+  flex: 1;
+}
+
+/* Make the app take the full height of viewport */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
